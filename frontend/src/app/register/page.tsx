@@ -13,7 +13,7 @@ export default function Register() {
 
     try {
       const response = await fetch(
-       "https://krikbuzz-live-wkwl.onrender.com/api/auth/login",
+       "https://krikbuzz-live-wkwl.onrender.com/api/auth/register",
         {
           method: "POST",
           headers: {
