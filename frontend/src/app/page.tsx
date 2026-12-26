@@ -94,7 +94,7 @@ const chatInterval=setInterval(()=>{
   const fetchMatches = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/matches"
+      "https://krikbuzz-live-wkwl.onrender.com/api/leaderboard"
       );
 
       if (!response.ok) {
