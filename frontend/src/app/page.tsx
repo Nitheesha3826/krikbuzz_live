@@ -132,7 +132,7 @@ fetchMyPredictions();
 
   // Connect to WebSocket
   const socket = new WebSocket(
-    "ws://localhost:5000/ws?matchId=demo&since=0"
+   "wss://krikbuzz-live-wkwl.onrender.com/ws?matchId=demo&since=0"
   );
 
   socket.onopen = () => {
